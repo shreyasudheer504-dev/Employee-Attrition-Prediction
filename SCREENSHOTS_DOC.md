@@ -488,6 +488,8 @@ The objective is to classify the employee into one of these two categories based
 
 The system is designed to support workforce analysis and should not be treated as a definitive assessment of an individual's future employment decision.
 
+![Figure 9 – Employee Assessment Interface](screenshots/s10.png)
+
 ### 7.6 Employee Attrition Prediction – Input Interface
 
 **Figure 11: Employee Information Input Form**
