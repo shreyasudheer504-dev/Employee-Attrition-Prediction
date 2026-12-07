@@ -234,10 +234,13 @@ This project demonstrates the practical application of Python, machine learning,
 
 ---
 
-  You can now view your Streamlit app in your browser.
+ ## Live Application
 
-  Local URL: http://localhost:8502
-  Network URL: http://192.168.1.12:8502
+**People Intelligence – Workforce Analytics Platform**
+
+Explore the interactive Employee Attrition Prediction application.
+
+[🚀 Click Here to Open the Live Application](https://employee-attrition-prediction-ecqdlhrra8hydra7t5z3xr.streamlit.app/)
 
 ## Connect With Me
 
