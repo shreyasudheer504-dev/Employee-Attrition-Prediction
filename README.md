@@ -1,245 +1,75 @@
-# Employee-Attrition-Prediction
-An Employee Attrition Prediction system using Machine Learning and Streamlit. It applies Decision Tree, Random Forest, and XGBoost to predict employee attrition, analyze workforce trends, and provide interactive insights through a user-friendly dashboard.
+## Application Screenshots and Explanation
 
-## Employee Attrition Prediction Using Machine Learning
+The following screenshots show the different pages and features of the People Intelligence – Workforce Analytics Platform.
 
-An interactive machine learning application that predicts employee attrition and provides workforce analytics through a Streamlit dashboard.
+### Executive Overview Dashboard
 
-## 1. Project Overview
+This is the main page of the application. It introduces the platform and provides an overview of employee attrition and workforce analysis.
 
-Employee attrition is a major challenge for organizations because employee turnover can affect productivity, recruitment costs, team performance, and business growth.
+### Workforce Distribution
 
-This project develops an interactive **Employee Attrition Prediction System** using Machine Learning techniques. It analyzes employee-related information to identify patterns associated with attrition and predicts whether an employee is likely to leave the organization.
+This section shows the number of employees who stayed and employees who left the organization. It helps users understand the overall employee distribution.
 
-The application integrates three machine learning algorithms — Decision Tree, Random Forest, and XGBoost — with a Streamlit-based interface. It also provides workforce analytics, model performance comparisons, and employee-level predictions.
+### Analytical Modules
 
-## 2. Project Objectives
+This section displays the different analysis options available in the application. Users can explore workforce information through different analytical sections.
 
-- Predict employee attrition using machine learning algorithms.
-- Analyze workforce characteristics and employee-related trends.
-- Identify factors associated with employee attrition.
-- Compare the performance of different classification models.
-- Present analytical results through an interactive dashboard.
-- Support data-driven workforce analysis and decision-making.
+### Workforce Summary
 
-## 3. Key Features
+This page displays important employee statistics, including total employees, retained employees, departed employees, and the overall attrition rate.
 
-### Executive Overview
-- Displays important workforce statistics.
-- Provides an overview of employee attrition.
-- Presents key organizational metrics through interactive visualizations.
+### Department-Wise Attrition Analysis
 
-### Workforce Insights
-- Department-wise attrition analysis.
-- Employee age distribution.
-- Overtime and attrition analysis.
-- Job satisfaction analysis.
-- Workforce trends and observations.
+This section shows employee attrition in different departments, such as Sales, Research & Development, and Human Resources. It helps identify which department has a higher attrition rate.
 
-### Attrition Prediction
-- Accepts employee details through an interactive form.
-- Generates predictions using three trained machine learning models.
-- Displays attrition probabilities.
-- Compares predictions across the models.
-- Provides an overall prediction summary.
+### Employee Age Analysis
 
-### Model Intelligence
-- Compares Decision Tree, Random Forest, and XGBoost.
-- Displays accuracy, precision, recall, and F1-score.
-- Provides confusion matrices for model evaluation.
-- Highlights differences in model performance.
+This section shows the relationship between employee age and attrition. It helps compare the age distribution of employees who stayed and those who left.
 
-### Project Information
-- Provides an overview of the project.
-- Explains the technologies and machine learning approaches used.
+### Overtime Attrition Analysis
 
-## 4. Machine Learning Models
+This section compares employee attrition based on overtime. It helps users understand how attrition differs between employees who work overtime and those who do not.
 
-Three supervised machine learning classification algorithms are used:
+### Job Satisfaction Analysis
 
-| Algorithm | Description |
-|---|---|
-| Decision Tree | Uses decision rules to classify employee attrition. |
-| Random Forest | Combines multiple decision trees to improve prediction performance. |
-| XGBoost | Uses gradient boosting to build an ensemble of predictive trees. |
+This section displays employee job satisfaction levels. It uses four categories: Low, Medium, High, and Very High, to help understand satisfaction patterns.
 
-The models are evaluated using a stratified 80:20 train-test split.
+### Key Workforce Observations
 
-## 5. Model Performance
+This section highlights the main findings from the workforce analysis, including department-wise attrition, employee age, overtime, and job satisfaction.
 
-The following results were obtained during model evaluation:
+### Employee Assessment Overview
 
-| Evaluation Metric | Decision Tree | Random Forest | XGBoost |
-|---|---:|---:|---:|
-| Accuracy | 36.73% | 82.65% | 86.05% |
-| Precision | 14.36% | 33.33% | 68.75% |
-| Recall | 59.57% | 8.51% | 23.40% |
-| F1-Score | 23.14% | 13.56% | 34.92% |
+This page introduces the employee attrition prediction feature. Users can enter employee details and check the prediction results using machine learning models.
 
-**Performance Observation:**
+### Employee Attrition Prediction – Input Interface
 
-XGBoost achieved the highest accuracy, precision, and F1-score among the three evaluated models. Decision Tree achieved the highest recall.
+This section contains a form where users enter employee information such as job role, job level, salary, job satisfaction, overtime, work experience, and other details.
 
-The results also indicate that identifying employees who are likely to leave remains challenging. The dataset has an imbalanced target variable, which can affect the models' ability to identify employees belonging to the attrition class.
+After entering the information, the user clicks the **Generate Attrition Prediction** button to get the results.
 
-These metrics represent the evaluated test dataset and should not be interpreted as a guarantee of real-world prediction performance.
+### Prediction Results
 
-## 6. Dataset
+After submitting the employee details, the application generates predictions using Decision Tree, Random Forest, and XGBoost.
 
-This project uses the IBM HR Analytics Employee Attrition dataset.
+It displays the predicted result and probability given by each model, helping users compare their outputs.
 
-**Dataset details:**
-- Total records: 1,470 employees
-- Total attributes: 35
-- Target variable: `Attrition`
-- Problem type: Binary Classification
+### Model Comparison and Interpretation
 
-The dataset contains employee-related information such as:
+This section compares the predictions from all three models. It shows whether the models agree on the employee's predicted status and which model gives the highest estimated attrition probability.
 
-- Age and Gender
-- Department and Job Role
-- Monthly Income and Daily Rate
-- Job Satisfaction
-- Work-Life Balance
-- Years at Company
-- Total Working Years
-- Overtime
-- Business Travel
-- Education and Marital Status
+### Model Intelligence – Performance Evaluation
 
-The target variable indicates whether an employee has left the organization (`Yes`) or stayed (`No`).
+This section displays the performance of the three machine learning models using accuracy, precision, recall, and F1-score. It helps users understand how well each model performs.
 
-## 7. Technologies Used
+### Best Performing Model
 
-**Programming Language**
-- Python
+This section highlights the model with the best performance across the evaluated metrics. XGBoost achieves the highest accuracy, precision, and F1-score, while Decision Tree achieves the highest recall.
 
-**Machine Learning**
-- Scikit-learn
-- XGBoost
+### Model Comparison Chart
 
-**Data Analysis and Processing**
-- Pandas
-- NumPy
+This section presents a graphical comparison of the three models. Users can easily compare their accuracy, precision, recall, and F1-score.
 
-**Data Visualization**
-- Matplotlib
-- Seaborn
-- Streamlit Charts
+### Overall Application Objective
 
-**Application Development**
-- Streamlit
-
-**Model Storage**
-- Pickle
-- XGBoost JSON Model Format
-
-## 8. Project Structure
-
-```text
-employee-attrition-prediction/
-│
-├── app.py
-│
-├── WA_Fn-UseC_-HR-Employee-Attrition.csv
-│
-├── classical_models.pkl
-│
-├── xgboost_model.json
-│
-├── requirements.txt
-│
-└── README.md
-```
-
-## 9. Installation and Execution
-
-Follow these steps to run the project locally.
-
-### Step 1: Clone the Repository
-
-```bash
-git clone git@github.com:shreyasudheer504-dev/Employee-Attrition-Prediction.git
-```
-
-### Step 2: Navigate to the Project Folder
-
-```bash
-cd employee-attrition-prediction
-```
-
-### Step 3: Install Dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### Step 4: Run the Streamlit Application
-
-```bash
-streamlit run app.py
-```
-
-The application will open in your browser at the local Streamlit address displayed in the terminal.
-
-## 10. Requirements
-
-The project dependencies are listed in `requirements.txt`.
-
-```text
-streamlit
-pandas
-numpy
-scikit-learn
-joblib
-matplotlib
-seaborn
-xgboost
-```
-
-## 11. Applications
-
-This project demonstrates how machine learning can be applied to workforce analytics and employee attrition analysis.
-
-Potential applications include:
-
-- Understanding employee turnover patterns.
-- Exploring workforce trends across departments.
-- Supporting HR analytics.
-- Identifying areas that may require further employee engagement analysis.
-- Comparing predictive models for workforce-related classification tasks.
-
-The application is intended for analytical and educational purposes. Its predictions should not be used as the sole basis for employment-related decisions.
-
-## 12. Limitations and Future Improvements
-
-**Current Limitations**
-- The dataset is imbalanced, affecting attrition-class prediction.
-- Model recall indicates scope for improvement.
-- Predictions depend on the quality and characteristics of the training dataset.
-- The system uses a sample HR dataset rather than live organizational data.
-
-**Future Enhancements**
-- Apply class-imbalance handling techniques.
-- Improve recall and overall classification performance.
-- Introduce explainable AI techniques such as SHAP.
-- Add more advanced employee attrition analysis.
-- Explore deployment through a cloud platform.
-- Integrate real-time organizational data where appropriate.
-
-## 13. Conclusion
-
-The Employee Attrition Prediction project combines machine learning, data analysis, and interactive dashboard development to explore employee attrition patterns.
-
-By integrating Decision Tree, Random Forest, and XGBoost, the system provides a comparative view of classification performance along with workforce insights and interactive predictions.
-
-This project demonstrates the practical application of Python, machine learning, and data visualization in the field of HR analytics.
-
----
-
-## Connect With Me
-
-- **LinkedIn:** [My LinkedIn Profile](https://linkedin.com/in/shreya-sudheer-7641b9345/)
-- **GitHub:** [My GitHub Profile](https://github.com/shreyasudheer504-dev)
-
-**If you find this project interesting, feel free to explore the repository!**
+This section explains the main purpose of the platform. It combines workforce analysis, employee information, machine learning predictions, and model evaluation to support better workforce understanding and planning.
