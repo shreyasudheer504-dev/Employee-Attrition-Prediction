@@ -159,7 +159,7 @@ Follow these steps to run the project locally.
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/employee-attrition-prediction.git
+git clone git@github.com:shreyasudheer504-dev/Employee-Attrition-Prediction.git
 ```
 
 ### Step 2: Navigate to the Project Folder
