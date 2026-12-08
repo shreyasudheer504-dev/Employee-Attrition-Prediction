@@ -240,7 +240,7 @@ This project demonstrates the practical application of Python, machine learning,
 
 Explore the interactive Employee Attrition Prediction application.
 
-[🚀 Click Here to Open the Live Application](https://employee-attrition-prediction-ecqdlhrra8hydra7t5z3xr.streamlit.app/)
+[ Click Here to Open the Live Application](https://employee-attrition-prediction-ecqdlhrra8hydra7t5z3xr.streamlit.app/)
 
 ## Connect With Me
 
